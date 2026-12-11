@@ -1,3 +1,3 @@
 # Training Git
 
-First content to be created.
+This is the python app to validation.
