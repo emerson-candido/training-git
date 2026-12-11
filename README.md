@@ -9,6 +9,6 @@ This is a new feature, you can you.
 This is how you authenticate:
 
 ```shell
-username: myuser123
+username: myuser2
 password: samplepassword
 ```
